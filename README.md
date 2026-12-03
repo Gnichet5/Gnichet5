@@ -74,7 +74,7 @@ Machine Learning, Deep Learning, hyperparameter optimization with Optuna and fra
 
 ## Featured Projects
 
-### Observability & SRE Lab
+### 1. [Observability & SRE Lab](https://github.com/Gnichet5/devops-observability-lab)
 
 A distributed application environment designed to explore monitoring, observability and reliability engineering through controlled failure experiments.
 
@@ -100,29 +100,33 @@ A simulated dependency failure reduced the Success SLI to 64.52%, while both ser
 
 Personal laboratory built with AI-assisted implementation and validated through controlled local experiments.
 
-### AWS Infrastructure as Code Lab
+### 2. [AWS Infrastructure as Code Lab](https://github.com/Gnichet5/aws-cloudformation-iac-lab)
 
-Reproducible AWS infrastructure using CloudFormation, including VPC, subnets, routing, Internet Gateway, IAM roles and EC2 instances.
+Reproducible AWS infrastructure using CloudFormation (`lab-web-iac`), including VPC, subnets, routing, Internet Gateway, IAM roles and EC2 instances.
 
-Explored infrastructure lifecycle management, Change Sets and controlled infrastructure updates.
+Explored infrastructure lifecycle management, Change Sets (`add-web-server-v1`) and controlled infrastructure updates.
 
-### Deployment & Rollback Lab
+### 3. [Deployment & Rollback Lab](https://github.com/Gnichet5/deployment-rollback-lab)
 
-A practical experiment focused on application version compatibility, feature flags and safe rollback strategies.
+A practical experiment focused on application version compatibility, feature flags and safe rollback strategies (`v1` / `v1.1` / `v2`).
 
 Demonstrated how separating read and write capabilities can help preserve data compatibility during application rollbacks.
 
-### AWS EC2 & Networking Lab
+### 4. [AWS EC2 & Networking Lab](https://github.com/Gnichet5/aws-ec2-networking-lab)
 
-Provisioning and troubleshooting a web server using EC2, VPC, Security Groups and AWS Systems Manager.
+Provisioning and troubleshooting a web server using EC2, VPC (`10.20.0.0/16`), Security Groups and AWS Systems Manager Session Manager.
 
 Focused on networking, connectivity diagnostics, secure administrative access and resource lifecycle management.
 
-### Credit Card Fraud Detection
+### 5. [Credit Card Fraud Detection](https://github.com/Gnichet5/Produto-TCC)
 
 Machine Learning research focused on fraud detection and hyperparameter optimization with Optuna.
 
 Explored Random Forest, XGBoost, LightGBM, imbalanced datasets and model evaluation.
+
+### 6. [Award-winning AI Research](https://github.com/Gnichet5/SIINTEC)
+
+Award-winning research paper presented at XI SIINTEC, applying Artificial Intelligence and Machine Learning techniques.
 
 ---
 
