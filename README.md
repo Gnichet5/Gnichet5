@@ -34,7 +34,7 @@ Undergraduate thesis on detecting fraud in imbalanced datasets. The prototype co
 
 ### 7. [Award-winning AI Research — XI SIINTEC](https://github.com/Gnichet5/SIINTEC)
 
-Award-winning research presented at XI SIINTEC on temperature control in data centers. This conference paper is separate from my undergraduate fraud detection thesis.
+Our award-winning XI SIINTEC research compared training strategies for deep reinforcement learning agents in a simulated industrial temperature-control environment. This conference paper is separate from my undergraduate fraud detection thesis.
 
 ## Certifications & Education
 
