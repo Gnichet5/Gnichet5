@@ -22,23 +22,29 @@ Modular Terraform (`>= 1.10`) AWS lab using dual-role GitHub Actions OIDC federa
 
 [Repository](https://github.com/Gnichet5/terraform-cicd-oidc-lab) · [Validation Evidence](https://github.com/Gnichet5/terraform-cicd-oidc-lab/blob/main/evidence/terraform-validation.txt) · [CI/CD Pipeline](https://github.com/Gnichet5/terraform-cicd-oidc-lab/actions/workflows/terraform-cicd.yml)
 
-### 4. [AWS CloudFormation IaC Lab](https://github.com/Gnichet5/aws-cloudformation-iac-lab)
+### 4. Kubernetes Zero-Downtime Rollout, Safe Rollback & DevSecOps Lab
+
+Kubernetes v1.31 + Kustomize v5 lab (`base`, `staging`, `production`) packaging a zero-dependency HTTP/SQLite service (`v2` → safe `v1.1` rollback with feature flags and `SIGTERM` `/readyz` draining) under Pod Security Admission `restricted`, non-root read-only containers (`UID 10001`, `cap-drop ALL`), `preStop` delay, `PDB`, `HPA` and default-deny `NetworkPolicy`. Validated via Docker smoke testing, Kustomize v5.4.3 + Kubeconform v0.6.7 `-strict` (`27/27` rendered resources valid), and a Python Policy-as-Code scanner (`K8S-001..K8S-012`, 16 compatibility & mutation tests).
+
+[Repository](https://github.com/Gnichet5/k8s-rollout-security-lab) · [Validation Evidence](https://github.com/Gnichet5/k8s-rollout-security-lab/blob/main/evidence/k8s-validation.txt) · [CI/CD Pipeline](https://github.com/Gnichet5/k8s-rollout-security-lab/actions/workflows/k8s-ci.yml)
+
+### 5. [AWS CloudFormation IaC Lab](https://github.com/Gnichet5/aws-cloudformation-iac-lab)
 
 Reconstructed templates from an AWS exercise that evolved a VPC stack into an EC2 web server using a CloudFormation Change Set. Includes IAM, security groups and teardown instructions.
 
-### 5. [Deployment & Rollback Lab](https://github.com/Gnichet5/deployment-rollback-lab)
+### 6. [Deployment & Rollback Lab](https://github.com/Gnichet5/deployment-rollback-lab)
 
 Local experiment on application rollback and data compatibility across three versions. Separates read and write capabilities with feature flags to demonstrate a staged migration.
 
-### 6. [AWS EC2 & Networking Lab](https://github.com/Gnichet5/aws-ec2-networking-lab)
+### 7. [AWS EC2 & Networking Lab](https://github.com/Gnichet5/aws-ec2-networking-lab)
 
 AWS lab covering VPC routing, security groups, EC2 web server troubleshooting and administrative access through Systems Manager Session Manager.
 
-### 7. [Credit Card Fraud Detection](https://github.com/Gnichet5/Produto-TCC)
+### 8. [Credit Card Fraud Detection](https://github.com/Gnichet5/Produto-TCC)
 
 Undergraduate thesis on detecting fraud in imbalanced datasets. The prototype connects a LightGBM model to a FastAPI backend and a React interface for file uploads.
 
-### 8. [Award-winning AI Research — XI SIINTEC](https://github.com/Gnichet5/SIINTEC)
+### 9. [Award-winning AI Research — XI SIINTEC](https://github.com/Gnichet5/SIINTEC)
 
 Our award-winning XI SIINTEC research compared training strategies for deep reinforcement learning agents in a simulated industrial temperature-control environment. This conference paper is separate from my undergraduate fraud detection thesis.
 
@@ -48,4 +54,4 @@ Our award-winning XI SIINTEC research compared training strategies for deep rein
 - Bachelor's degree in Computer Science, UNIJORGE
 - Cloud computing training, Escola da Nuvem
 
-I use AI tools to assist implementation and documentation in personal projects. Each lab explicitly records how its results were validated (local experiments, Terraform CLI validation or automated CI runs) without overstating production scope.
+I use AI tools to assist implementation and documentation in personal projects. Each lab explicitly records how its results were validated (local experiments, Terraform/Kubeconform CLI validation or automated CI runs) without overstating production scope.
