@@ -6,15 +6,17 @@ Systems Analyst and Computer Science graduate based in Bahia, Brazil. I build an
 
 ## Featured Projects
 
-### 1. ReleaseDiff
+### 1. ReleaseDiff (`v0.3.0`)
 
-Python library and CLI for comparing releases across Git repositories. It detects partial rollbacks and divergent histories, and flags incomplete evidence from shallow clones. It produces terminal, Markdown and JSON reports and has no third-party Python runtime dependencies. GitHub Actions runs automated tests on Windows and Linux.
+Python library and CLI for comparing releases across Git repositories (`releasediff snapshot` & `releasediff compare`). It generates v1 manifests from local checkouts, detects partial rollbacks and divergent histories, flags exited commits touching database migrations, enforces CI/CD policy gates (`--fail-on rollback|diverged|migration`), and writes GitHub Actions step summaries with zero third-party runtime dependencies. GitHub Actions runs 167 automated tests across Windows and Linux (Python 3.11 & 3.14).
 
 [Repository](https://github.com/Gnichet5/releaseDiff) · [Interactive Demo](https://gnichet5.github.io/releaseDiff/) · [Latest Release](https://github.com/Gnichet5/releaseDiff/releases/latest) · [CI/CD Pipeline](https://github.com/Gnichet5/releaseDiff/actions/workflows/ci.yml)
 
-### 2. [DevOps Observability & SRE Lab](https://github.com/Gnichet5/devops-observability-lab)
+### 2. DevOps Observability & SRE Lab
 
-Personal lab with two Spring Boot services and correlated metrics, logs and distributed traces. In a controlled Game Day, the first alert fired after 41 seconds. Recovery was validated after 185 seconds with 326 requests, zero failures and p95 latency of 13.6 ms. [Incident report](https://github.com/Gnichet5/devops-observability-lab/blob/main/docs/incidents/INC-LAB-001.md)
+Personal lab with two Spring Boot services and correlated metrics, logs and distributed traces. In a controlled Game Day, the first alert fired after 41 seconds. Recovery was validated after 185 seconds with 326 requests, zero failures and p95 latency of 13.6 ms. CI validates Docker Compose, `promtool` rules/tests, `amtool`, Grafana JSON dashboards and Java 21 service tests.
+
+[Repository](https://github.com/Gnichet5/devops-observability-lab) · [Incident Report](https://github.com/Gnichet5/devops-observability-lab/blob/main/docs/incidents/INC-LAB-001.md) · [CI/CD Pipeline](https://github.com/Gnichet5/devops-observability-lab/actions/workflows/ci.yml)
 
 ### 3. Terraform DevSecOps CI/CD & Keyless OIDC Lab
 
@@ -30,15 +32,15 @@ Kubernetes v1.31 + Kustomize v5 lab (`base`, `staging`, `production`) packaging 
 
 ### 5. [AWS CloudFormation IaC Lab](https://github.com/Gnichet5/aws-cloudformation-iac-lab)
 
-Reconstructed templates from an AWS exercise that evolved a VPC stack into an EC2 web server using a CloudFormation Change Set. Includes IAM, security groups and teardown instructions.
+Reconstructed templates from an AWS exercise that evolved a VPC stack into an EC2 web server using a CloudFormation Change Set. Includes IAM, security groups, teardown instructions and automated `cfn-lint` + `shellcheck` [CI](https://github.com/Gnichet5/aws-cloudformation-iac-lab/actions/workflows/ci.yml).
 
 ### 6. [Deployment & Rollback Lab](https://github.com/Gnichet5/deployment-rollback-lab)
 
-Local experiment on application rollback and data compatibility across three versions. Separates read and write capabilities with feature flags to demonstrate a staged migration.
+Local experiment on application rollback and data compatibility across three versions. Separates read and write capabilities with feature flags to demonstrate a staged migration, backed by automated `pytest` and container smoke-test [CI](https://github.com/Gnichet5/deployment-rollback-lab/actions/workflows/ci.yml).
 
 ### 7. [AWS EC2 & Networking Lab](https://github.com/Gnichet5/aws-ec2-networking-lab)
 
-AWS lab covering VPC routing, security groups, EC2 web server troubleshooting and administrative access through Systems Manager Session Manager.
+AWS lab covering VPC routing, security groups, EC2 web server troubleshooting and administrative access through Systems Manager Session Manager, with automated ShellCheck, PowerShell AST and security hygiene [CI](https://github.com/Gnichet5/aws-ec2-networking-lab/actions/workflows/ci.yml).
 
 ### 8. [Credit Card Fraud Detection](https://github.com/Gnichet5/Produto-TCC)
 
